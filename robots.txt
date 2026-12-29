@@ -1,0 +1,9 @@
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Hostname
+Host: https://communioncbo.org
+
+# Sitemaps help search engines find your content faster
+Sitemap: https://communioncbo.org/sitemap.xml
